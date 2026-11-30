@@ -1,15 +1,25 @@
-# Voice Agents Build Night
+<div align="center">
 
-Agentic AI @ UIUC x ElevenLabs. Monday, November 30, 2026, 7 to 9 PM, Sunset Studio in the Siebel Center for Design.
+# Voice Agents Build Night: Agentic AI @ UIUC x ElevenLabs
 
-Build a voice agent with ElevenLabs in one night. The theme is **driving and racing**: if your agent has anything to do with driving or racing, it fits.
+Build a voice agent with ElevenLabs in one night. Tonight's theme is **driving and racing**: if your agent has anything to do with driving or racing, it fits!
+
+[![Event handbook on Notion](https://img.shields.io/badge/Event_handbook-Notion-000000?logo=notion&logoColor=white)](https://agenticai-uiuc.notion.site/Agentic-AI-UIUC-x-ElevenLabs-Voice-Agents-Build-Night-427625ba5c868089b9d3c2eb0a889ed3)
+[![Submit on Devpost](https://img.shields.io/badge/Submit-Devpost-003E54?logo=devpost&logoColor=white)](https://agentic-ai-elevenlabs-night.devpost.com)
+[![ElevenLabs Discord](https://img.shields.io/badge/ElevenLabs-Discord-5865F2?logo=discord&logoColor=white)](https://discord.gg/VnBvbbcdEC)
+[![Event page on Luma](https://img.shields.io/badge/Event_page-Luma-FF5C39)](https://luma.com/zwz1jk16)
+
+</div>
+
+> [!IMPORTANT]
+> **The [Notion page](https://agenticai-uiuc.notion.site/Agentic-AI-UIUC-x-ElevenLabs-Voice-Agents-Build-Night-427625ba5c868089b9d3c2eb0a889ed3) is the full handbook for tonight!** Read it first for the schedule, rules, theme ideas, prizes, voting, and how to claim your free Creator month. This repo is your starter build kit: the prompt for your coding agent, the info from the slides, and free resources for driving/racing data!
 
 ## Links
 
+- Event handbook on Notion: [agenticai-uiuc.notion.site](https://agenticai-uiuc.notion.site/Agentic-AI-UIUC-x-ElevenLabs-Voice-Agents-Build-Night-427625ba5c868089b9d3c2eb0a889ed3)
 - Slides: [`slides/Voice Agents Build Night.pptx`](slides/Voice%20Agents%20Build%20Night.pptx), so you can copy the prompt straight off the slide
 - Submit on Devpost by 9:00 PM: [agentic-ai-elevenlabs-night.devpost.com](https://agentic-ai-elevenlabs-night.devpost.com)
-- Notion page: [agenticai-uiuc.notion.site/427625ba5c868089b9d3c2eb0a889ed3](https://agenticai-uiuc.notion.site/427625ba5c868089b9d3c2eb0a889ed3)
-- ElevenLabs Discord, for your free Creator month and #hackathon-support: [discord.gg/VnBvbbcdEC](https://discord.gg/VnBvbbcdEC)
+- ElevenLabs Discord, for your free Creator month and `#hackathon-support`: [discord.gg/VnBvbbcdEC](https://discord.gg/VnBvbbcdEC)
 - Event page: [luma.com/zwz1jk16](https://luma.com/zwz1jk16)
 
 ## Schedule
@@ -24,12 +34,12 @@ Build a voice agent with ElevenLabs in one night. The theme is **driving and rac
 ## 1. Claim your free Creator month
 
 1. Join the [ElevenLabs Discord](https://discord.gg/VnBvbbcdEC).
-2. Finish onboarding and open #coupon-codes.
-3. Click Start Redemption and pick our event.
+2. Finish onboarding and open `#coupon-codes`.
+3. Click **Start Redemption** and pick our event.
 4. Enter the email you used on Luma.
-5. On the free plan, go to Subscription, pick Creator and apply the code.
+5. On the free plan, go to **Subscription**, pick **Creator** and apply the code.
 
-Codes are tied to your Luma email. If the bot has trouble finding yours, ask in #hackathon-support.
+Codes are tied to your Luma email. If the bot has trouble finding yours, ask in `#hackathon-support`.
 
 ## 2. Get an API key
 
@@ -45,7 +55,8 @@ Please install the ElevenLabs CLI and run elevenlabs generate-skills so you know
 Also put this in the .env: ELEVENLABS_API_KEY = [paste your key]
 ```
 
-Keep `.env` in your `.gitignore` so the key stays off GitHub.
+> [!WARNING]
+> Keep `.env` in your `.gitignore` so the key stays off GitHub.
 
 `generate-skills` writes a SKILL.md for each CLI command group into `skills/`, which teaches your coding agent the whole CLI. If the install step gives you trouble, install it yourself:
 
@@ -60,14 +71,15 @@ Want your agent to follow a few ElevenLabs basics? Clone this repo and build ins
 
 Your coding agent writes the agent config, and you decide what goes in it.
 
-- Prompt: who it is and how it talks. ElevenLabs has a [prompting guide](https://elevenlabs.io/docs/eleven-agents/best-practices/prompting-guide).
-- First message: the first thing it says.
-- Voice: pick one from the library, or describe one ("a calm race engineer on team radio") and [Voice Design](https://elevenlabs.io/docs/eleven-creative/voices/voice-design) makes it.
-- Knowledge base: docs it can answer from, like a track guide. [Docs](https://elevenlabs.io/docs/eleven-agents/customization/knowledge-base).
-- Tools: what it can do. [Client tools](https://elevenlabs.io/docs/eleven-agents/customization/tools/client-tools) run code in your app, like flashing a pit board. [Server tools](https://elevenlabs.io/docs/eleven-agents/customization/tools/server-tools) call an API.
-- Sound effects: ElevenLabs makes an engine rev or a crowd roar from text ([docs](https://elevenlabs.io/docs/overview/capabilities/sound-effects)). Play them from a client tool.
+- **Prompt:** who it is and how it talks. ElevenLabs has a [prompting guide](https://elevenlabs.io/docs/eleven-agents/best-practices/prompting-guide).
+- **First message:** the first thing it says.
+- **Voice:** pick one from the library, or describe one ("a calm race engineer on team radio") and [Voice Design](https://elevenlabs.io/docs/eleven-creative/voices/voice-design) makes it.
+- **Knowledge base:** docs it can answer from, like a track guide. See the [knowledge base docs](https://elevenlabs.io/docs/eleven-agents/customization/knowledge-base).
+- **Tools:** what it can do. [Client tools](https://elevenlabs.io/docs/eleven-agents/customization/tools/client-tools) run code in your app, like flashing a pit board. [Server tools](https://elevenlabs.io/docs/eleven-agents/customization/tools/server-tools) call an API.
+- **Sound effects:** ElevenLabs makes an engine rev or a crowd roar from text ([docs](https://elevenlabs.io/docs/overview/capabilities/sound-effects)). Play them from a client tool.
 
-Describe each tool clearly. The description is how the agent decides when to use it.
+> [!TIP]
+> Describe each tool clearly. The description is how the agent decides when to use it.
 
 The code from the slides is in [`snippets/`](snippets), ready to copy:
 
@@ -82,7 +94,7 @@ The code from the slides is in [`snippets/`](snippets), ready to copy:
 
 ## Free racing data
 
-Both of these work without a key.
+Neither of these needs a key.
 
 [OpenF1](https://openf1.org) has live timing, laps, gaps, pit stops and team radio mp3s. `session_key=latest` gets the most recent session, which right now is the Qatar GP race from November 29.
 
@@ -103,15 +115,17 @@ https://api.jolpi.ca/ergast/f1/current/driverStandings.json
 
 We recommend a web app tonight. If you want something else:
 
-- Mobile: [React Native](https://elevenlabs.io/docs/eleven-agents/libraries/react-native), [Swift](https://elevenlabs.io/docs/eleven-agents/libraries/swift) and [Kotlin](https://elevenlabs.io/docs/eleven-agents/libraries/kotlin) SDKs.
-- Website widget: one HTML tag. `elevenlabs agents widget embed <agent_id>` prints it for you.
+- **Mobile:** [React Native](https://elevenlabs.io/docs/eleven-agents/libraries/react-native), [Swift](https://elevenlabs.io/docs/eleven-agents/libraries/swift) and [Kotlin](https://elevenlabs.io/docs/eleven-agents/libraries/kotlin) SDKs.
+- **Website widget:** one HTML tag. `elevenlabs agents widget embed <agent_id>` prints it for you.
 
 ## Rough plan
 
-- 7:15: pick an idea, paste the prompt, say hi to it.
-- Most of the night: prompt, voice, a tool or two. Try it out loud a lot.
-- Around 8:40: screen record 1 to 2 minutes of it working.
-- 9:00: submit on Devpost.
+| When | What |
+|-|-|
+| 7:15 | Pick an idea, paste the prompt, say hi to it. |
+| Most of the night | Prompt, voice, a tool or two. Try it out loud a lot. |
+| Around 8:40 | Screen record 1 to 2 minutes of it working. |
+| 9:00 | Submit on Devpost. |
 
 ## Rules and submitting
 
@@ -119,7 +133,7 @@ We recommend a web app tonight. If you want something else:
 - Build it tonight. Templates and AI coding tools are fine.
 - Use ElevenLabs and fit the theme.
 
-Submit on [Devpost](https://agentic-ai-elevenlabs-night.devpost.com) by 9:00 PM, one entry per team, with:
+Submit on [Devpost](https://agentic-ai-elevenlabs-night.devpost.com) by **9:00 PM**, one entry per team, with:
 
 - a 1 to 2 minute screen recording of it working
 - the ElevenLabs features you used
@@ -127,7 +141,7 @@ Submit on [Devpost](https://agentic-ai-elevenlabs-night.devpost.com) by 9:00 PM,
 
 ## Prizes and voting
 
-Community voting on Devpost runs from 9 PM tonight until Friday, December 4 at 9:00 PM CT. Anyone with a Devpost account can vote, so share your project.
+Community voting on Devpost runs from 9 PM tonight until **Friday, December 4 at 9:00 PM CT**. Anyone with a Devpost account can vote, so share your project.
 
 | Who | Prize |
 |-|-|
@@ -139,7 +153,7 @@ One prize per team. Codes go to your Luma email, and we email the winners after 
 
 ## Getting help
 
-- #hackathon-support on the [ElevenLabs Discord](https://discord.gg/VnBvbbcdEC). Their team answers questions during the event.
+- `#hackathon-support` on the [ElevenLabs Discord](https://discord.gg/VnBvbbcdEC). Their team answers questions during the event.
 - The [ElevenLabs quickstart](https://elevenlabs.io/docs/eleven-agents/quickstart) and the [CLI docs](https://elevenlabs.io/docs/eleven-agents/operate/cli).
 - Anyone from Agentic AI @ UIUC in the room.
 - After the event, fill out the [ElevenLabs feedback form](https://forms.gle/gHs8mGFGSPt6Hrco9).
