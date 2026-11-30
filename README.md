@@ -6,8 +6,7 @@ Build a voice agent with ElevenLabs in one night. The theme is **driving and rac
 
 ## Links
 
-- Slides as a PDF: [`slides/voice-agents-build-night.pdf`](slides/voice-agents-build-night.pdf)
-- Slides as a PPTX: [`slides/Voice Agents Build Night.pptx`](slides/Voice%20Agents%20Build%20Night.pptx), so you can copy the prompt straight off the slide
+- Slides: [`slides/Voice Agents Build Night.pptx`](slides/Voice%20Agents%20Build%20Night.pptx), so you can copy the prompt straight off the slide
 - Submit on Devpost by 9:00 PM: [agentic-ai-elevenlabs-night.devpost.com](https://agentic-ai-elevenlabs-night.devpost.com)
 - Notion page: [agenticai-uiuc.notion.site/427625ba5c868089b9d3c2eb0a889ed3](https://agenticai-uiuc.notion.site/427625ba5c868089b9d3c2eb0a889ed3)
 - ElevenLabs Discord, for your free Creator month and #hackathon-support: [discord.gg/VnBvbbcdEC](https://discord.gg/VnBvbbcdEC)
