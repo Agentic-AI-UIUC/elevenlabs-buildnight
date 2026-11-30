@@ -1,0 +1,17 @@
+{
+  "name": "Race Engineer",
+  "conversation_config": {
+    "agent": {
+      "first_message": "Radio check. How's the car feeling?",
+      "prompt": {
+        "prompt": "You're my race engineer. Short, calm radio calls.",
+        "llm": "gemini-2.5-flash",
+        "knowledge_base": [
+          { "type": "file", "name": "track_guide.pdf", "id": "..." }
+        ],
+        "tool_ids": ["tool_get_gaps"]
+      }
+    },
+    "tts": { "voice_id": "your_designed_voice" }
+  }
+}

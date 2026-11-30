@@ -1,0 +1,9 @@
+{
+  "type": "webhook",
+  "name": "get_gaps",
+  "description": "Live gap to the leader for every car",
+  "api_schema": {
+    "url": "https://api.openf1.org/v1/intervals?session_key=latest",
+    "method": "GET"
+  }
+}
